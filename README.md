@@ -265,4 +265,4 @@ real-time analytics reporting.
 
 ## 👨‍💻 Author
 
-Raj Singh
+Gautam Singla
